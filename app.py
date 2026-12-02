@@ -10,7 +10,7 @@ import yt_dlp
 # ==============================================================================
 # DIRECT CONFIGURATION (Edit these values directly before deploying to Render)
 # ==============================================================================
-MONGO_URI = "PASTE_YOUR_MONGO_URI_HERE"
+MONGO_URI = "mongodb+srv://kumaramarjit5538_db_user:C4nDO5Cdk59aTjl5@cluster0.onk404u.mongodb.net/?retryWrites=true&w=majority"
 AUTO_DELETE_SECONDS = 259200  # 3 days default (172800 = 2 days, 432000 = 5 days)
 MAX_IMAGE_BYTES = 110 * 1024  # 110 KB max Base64 payload limit
 # ==============================================================================
